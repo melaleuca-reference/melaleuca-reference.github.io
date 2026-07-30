@@ -1,0 +1,101 @@
+{
+  "lastReviewed": "2026-07-30",
+  "sources": [
+    {
+      "source_id": "melaleuca-home",
+      "title": "Melaleuca, The Wellness Company",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleuca.com/en-us/",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "product categories",
+        "company address",
+        "official social profiles",
+        "customer testimonials"
+      ]
+    },
+    {
+      "source_id": "melaleuca-facts",
+      "title": "About Melaleuca: The Wellness Company",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://melaleucafacts.com/",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "founding date",
+        "founder",
+        "headquarters",
+        "ownership",
+        "countries and territories",
+        "dated employee and product counts"
+      ]
+    },
+    {
+      "source_id": "melaleuca-leadership",
+      "title": "Melaleuca Leadership",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleucajournal.com/leadership-frank-vandersloot-jerry-felton/",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "Frank VanderSloot title",
+        "Jerry Felton title",
+        "May 2022 leadership transition"
+      ]
+    },
+    {
+      "source_id": "melaleuca-membership",
+      "title": "Becoming a Member",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleuca.com/help-center/faq/membership/becoming-a-member",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "member and non-member distinction",
+        "Product Points",
+        "monthly commitment",
+        "Backup Orders"
+      ]
+    },
+    {
+      "source_id": "melaleuca-foundation",
+      "title": "Melaleuca Foundation",
+      "owner": "Melaleuca Foundation",
+      "url": "https://www.melaleuca.org/",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "foundation history",
+        "charitable causes",
+        "Santa Lucia Children’s Home"
+      ]
+    },
+    {
+      "source_id": "melaleuca-jobs",
+      "title": "Melaleuca Jobs and Careers",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleucajobs.com/",
+      "source_type": "primary",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "employment",
+        "locations",
+        "company scale",
+        "career categories"
+      ]
+    },
+    {
+      "source_id": "bbb",
+      "title": "Melaleuca, Inc. BBB Business Profile",
+      "owner": "Better Business Bureau",
+      "url": "https://www.bbb.org/us/id/idaho-falls/profile/business-opportunities/melaleuca-inc-1296-1000001768",
+      "source_type": "third-party",
+      "retrieved": "2026-07-30",
+      "supports": [
+        "BBB accreditation",
+        "customer review and complaint directory"
+      ]
+    }
+  ]
+}

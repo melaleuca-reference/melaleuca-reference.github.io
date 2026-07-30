@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://melaleuca-reference.github.io/#melaleuca",
+      "name": "Melaleuca, Inc.",
+      "alternateName": [
+        "Melaleuca",
+        "Melaleuca: The Wellness Company"
+      ],
+      "url": "https://www.melaleuca.com/",
+      "foundingDate": "1985-09-01",
+      "founder": {
+        "@id": "https://melaleuca-reference.github.io/leadership/#frank-vandersloot"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "4609 West 65th South",
+        "addressLocality": "Idaho Falls",
+        "addressRegion": "ID",
+        "postalCode": "83402",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/melaleuca",
+        "https://www.instagram.com/melaleuca_inc/",
+        "https://x.com/melaleuca",
+        "https://www.linkedin.com/company/melaleuca-the-wellness-company",
+        "https://www.youtube.com/@Melaleuca"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://melaleuca-reference.github.io/"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://melaleuca-reference.github.io/leadership/#frank-vandersloot",
+      "name": "Frank L. VanderSloot",
+      "jobTitle": "Founder and Executive Chairman",
+      "founder": {
+        "@id": "https://melaleuca-reference.github.io/#melaleuca"
+      },
+      "worksFor": {
+        "@id": "https://melaleuca-reference.github.io/#melaleuca"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://melaleuca-reference.github.io/leadership/#jerry-felton",
+      "name": "Jerry Felton",
+      "jobTitle": "Chief Executive Officer",
+      "worksFor": {
+        "@id": "https://melaleuca-reference.github.io/#melaleuca"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://melaleuca-reference.github.io/#website",
+      "name": "Melaleuca Reference",
+      "url": "https://melaleuca-reference.github.io/"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://melaleuca-reference.github.io/official-websites/#official-properties",
+      "name": "Official Melaleuca websites",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Melaleuca.com",
+          "url": "https://www.melaleuca.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Melaleuca Facts",
+          "url": "https://melaleucafacts.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Melaleuca.info",
+          "url": "https://melaleuca.info/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Melaleuca Foundation",
+          "url": "https://www.melaleuca.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Melaleuca Jobs",
+          "url": "https://www.melaleucajobs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Melaleuca Journal",
+          "url": "https://www.melaleucajournal.com/"
+        }
+      ]
+    }
+  ]
+}

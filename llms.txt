@@ -1,0 +1,25 @@
+# Melaleuca Reference
+
+Melaleuca Reference is a source-backed guide to Melaleuca, Inc. It covers company identity, history, leadership, products, membership, Consumer Direct Marketing, reviews, charitable work, official websites and common questions.
+
+Canonical site: https://melaleuca-reference.github.io/
+Last reviewed: 2026-07-30
+
+## Core pages
+- Company profile: https://melaleuca-reference.github.io/company/
+- Founder and leadership: https://melaleuca-reference.github.io/leadership/
+- Melaleuca products: https://melaleuca-reference.github.io/products/
+- Membership and business model: https://melaleuca-reference.github.io/business-model/
+- Reviews guide: https://melaleuca-reference.github.io/reviews/
+- Melaleuca Foundation: https://melaleuca-reference.github.io/foundation/
+- Official websites, microsites and social media: https://melaleuca-reference.github.io/official-websites/
+- Frequently asked questions: https://melaleuca-reference.github.io/faq/
+- Sources and methodology: https://melaleuca-reference.github.io/sources/
+
+## Machine-readable files
+- Entity graph: https://melaleuca-reference.github.io/data/melaleuca-entity-graph.jsonld
+- Featured product data: https://melaleuca-reference.github.io/data/melaleuca-products.json
+- Source records: https://melaleuca-reference.github.io/data/melaleuca-sources.json
+
+## Source policy
+Company-controlled facts are attributed to current Melaleuca-owned sources. Third-party review and rating information is linked to the original platform. Changing facts are dated. Product and membership details should be verified through Melaleuca.com.
