@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-07-30",
+  "lastReviewed": "2026-08-02",
   "sources": [
     {
       "source_id": "melaleuca-home",
@@ -95,6 +95,125 @@
       "supports": [
         "BBB accreditation",
         "customer review and complaint directory"
+      ]
+    },
+    {
+      "source_id": "melaleuca-journal",
+      "title": "Melaleuca Journal",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleucajournal.com/",
+      "source_type": "primary",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "leadership announcements",
+        "company news",
+        "May 2022 leadership transition"
+      ]
+    },
+    {
+      "source_id": "melaleuca-news",
+      "title": "Melaleuca News",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleucanews.com/",
+      "source_type": "primary",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "company announcements",
+        "press material"
+      ]
+    },
+    {
+      "source_id": "melaleuca-info",
+      "title": "Melaleuca.info",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://melaleuca.info/",
+      "source_type": "primary",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "official microsite directory"
+      ]
+    },
+    {
+      "source_id": "melaleuca-income-statistics",
+      "title": "Melaleuca Income Statistics",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://www.melaleuca.com/help-center/income-statistics",
+      "source_type": "primary",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "referral bonus disclosure",
+        "published earnings figures"
+      ]
+    },
+    {
+      "source_id": "happi",
+      "title": "Melaleuca company profile",
+      "owner": "Happi",
+      "url": "https://www.happi.com/top-company-profile/melaleuca/",
+      "source_type": "trade",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "country count",
+        "employee count",
+        "product count",
+        "home and personal care sales ranking"
+      ]
+    },
+    {
+      "source_id": "dsa-member-record",
+      "title": "Melaleuca member record",
+      "owner": "Direct Selling Association",
+      "url": "https://www.dsa.org/forms/CompanyFormPublicMembers/view?id=7F3000005B2",
+      "source_type": "trade",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "DSA membership",
+        "markets served"
+      ]
+    },
+    {
+      "source_id": "dssrc-closure",
+      "title": "Melaleuca case closure",
+      "owner": "BBB National Programs, DSSRC",
+      "url": "https://bbbprograms.org/programs/advertising/dssrc/closures/melaleuca",
+      "source_type": "third-party",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "self-regulatory case closure"
+      ]
+    },
+    {
+      "source_id": "east-idaho-news",
+      "title": "Melaleuca convention draws thousands as the company celebrates 41 years of growth",
+      "owner": "East Idaho News",
+      "url": "https://www.eastidahonews.com/2026/05/melaleuca-convention-draws-thousands-as-the-company-celebrates-41-years-of-growth/",
+      "source_type": "news",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "2026 convention",
+        "company anniversary"
+      ]
+    },
+    {
+      "source_id": "glassdoor",
+      "title": "Melaleuca reviews",
+      "owner": "Glassdoor",
+      "url": "https://www.glassdoor.com/Reviews/Melaleuca-Reviews-E3289.htm",
+      "source_type": "third-party",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "employee reviews"
+      ]
+    },
+    {
+      "source_id": "indeed",
+      "title": "Melaleuca reviews",
+      "owner": "Indeed",
+      "url": "https://www.indeed.com/cmp/Melaleuca/reviews",
+      "source_type": "third-party",
+      "retrieved": "2026-08-02",
+      "supports": [
+        "employee reviews"
       ]
     }
   ]
