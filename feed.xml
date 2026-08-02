@@ -1,2 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Melaleuca Reference Updates</title><link>https://melaleuca-reference.github.io/</link><description>Updates to the Melaleuca Reference guide.</description><language>en-us</language><item><title>Melaleuca Reference site launched</title><link>https://melaleuca-reference.github.io/</link><guid>https://melaleuca-reference.github.io/#launch</guid><pubDate>Thu, 30 Jul 2026 07:30:00 GMT</pubDate><description>Initial publication of the company, products, leadership, membership, reviews, foundation, official sites and FAQ reference pages.</description></item></channel></rss>
+<rss version="2.0">
+  <channel>
+    <title>Melaleuca Reference updates</title>
+    <link>https://melaleuca-reference.github.io/</link>
+    <description>Updates to the reference guide.</description>
+    <item>
+      <title>Melaleuca Reference: Company, Products, Leadership and FAQs</title>
+      <link>https://melaleuca-reference.github.io/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/</guid>
+      <description>A source-backed guide to Melaleuca, its products, founder, leadership, Consumer Direct model, reviews, official websites and frequently asked questions.</description>
+    </item>
+    <item>
+      <title>About This Site and How It Sources Information</title>
+      <link>https://melaleuca-reference.github.io/about/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/about/</guid>
+      <description>What Melaleuca Reference is, how it selects and verifies sources, how corrections work, and its relationship to Melaleuca, Inc.</description>
+    </item>
+    <item>
+      <title>How Does Melaleuca Work? Membership and Consumer Direct Marketing</title>
+      <link>https://melaleuca-reference.github.io/business-model/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/business-model/</guid>
+      <description>How Melaleuca membership works, including Product Points, member pricing, non-member ordering, Backup Orders and Consumer Direct Marketing.</description>
+    </item>
+    <item>
+      <title>Melaleuca Company Profile and History</title>
+      <link>https://melaleuca-reference.github.io/company/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/company/</guid>
+      <description>Learn what Melaleuca is, when it was founded, where it is headquartered, who owns it and how the company operates.</description>
+    </item>
+    <item>
+      <title>Melaleuca FAQ: Company, Products, Membership and Reviews</title>
+      <link>https://melaleuca-reference.github.io/faq/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/faq/</guid>
+      <description>Answers to common questions about Melaleuca, including what it is, products, founder, CEO, membership, reviews, Product Points and jobs.</description>
+    </item>
+    <item>
+      <title>Melaleuca Foundation: Charitable Work and Humanitarian Programs</title>
+      <link>https://melaleuca-reference.github.io/foundation/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/foundation/</guid>
+      <description>Learn about the Melaleuca Foundation, its history, disaster relief, humanitarian aid, education, hunger relief and Santa Lucia Children's Home.</description>
+    </item>
+    <item>
+      <title>Independent Sources About Melaleuca</title>
+      <link>https://melaleuca-reference.github.io/independent-sources/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/independent-sources/</guid>
+      <description>Which sources about Melaleuca, Inc. are independent of the company: trade press, news reporting, court and agency records, watchdogs, and what nobody has verified.</description>
+    </item>
+    <item>
+      <title>What Countries Does Melaleuca Operate In?</title>
+      <link>https://melaleuca-reference.github.io/international/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/international/</guid>
+      <description>Melaleuca's own sources give four different country counts. This page sets the market lists side by side and shows which markets each source names.</description>
+    </item>
+    <item>
+      <title>Melaleuca Founder and Leadership: Frank VanderSloot and Jerry Felton</title>
+      <link>https://melaleuca-reference.github.io/leadership/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/leadership/</guid>
+      <description>Learn about Melaleuca founder Frank VanderSloot, CEO Jerry Felton and the company's current leadership roles.</description>
+    </item>
+    <item>
+      <title>Official Melaleuca Websites, Microsites and Social Media Accounts</title>
+      <link>https://melaleuca-reference.github.io/official-websites/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/official-websites/</guid>
+      <description>A directory of official Melaleuca websites, microsites, Facebook, Instagram, X, LinkedIn and YouTube profiles.</description>
+    </item>
+    <item>
+      <title>Melaleuca Products: Categories and Featured Products</title>
+      <link>https://melaleuca-reference.github.io/products/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/products/</guid>
+      <description>A guide to Melaleuca products, including cleaning, laundry, supplements, personal care, beauty, foods, essential oils and featured product lines.</description>
+    </item>
+    <item>
+      <title>Melaleuca Reviews: Products, Membership, Customer and Employee Feedback</title>
+      <link>https://melaleuca-reference.github.io/reviews/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/reviews/</guid>
+      <description>A practical guide to Melaleuca reviews, including product reviews, customer feedback, membership experiences, BBB records and employee reviews.</description>
+    </item>
+    <item>
+      <title>Melaleuca Reference Sources and Editorial Methodology</title>
+      <link>https://melaleuca-reference.github.io/sources/</link>
+      <guid isPermaLink="true">https://melaleuca-reference.github.io/sources/</guid>
+      <description>Source hierarchy, editorial standards, conflict handling and primary source directory for Melaleuca Reference.</description>
+    </item>
+  </channel>
+</rss>
