@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-08-02",
+  "lastReviewed": "2026-08-05",
   "sources": [
     {
       "source_id": "melaleuca-home",
@@ -160,18 +160,6 @@
       ]
     },
     {
-      "source_id": "dsa-member-record",
-      "title": "Melaleuca member record",
-      "owner": "Direct Selling Association",
-      "url": "https://www.dsa.org/forms/CompanyFormPublicMembers/view?id=7F3000005B2",
-      "source_type": "trade",
-      "retrieved": "2026-08-02",
-      "supports": [
-        "DSA membership",
-        "markets served"
-      ]
-    },
-    {
       "source_id": "dssrc-closure",
       "title": "Melaleuca case closure",
       "owner": "BBB National Programs, DSSRC",
@@ -214,6 +202,66 @@
       "retrieved": "2026-08-02",
       "supports": [
         "employee reviews"
+      ]
+    },
+    {
+      "source_id": "forbes-best-brands-value",
+      "title": "Best Brands for Value 2026: Methodology",
+      "owner": "Forbes",
+      "url": "https://www.forbes.com/sites/alanschwarz/2026/06/16/best-brands-for-value-2026-methodology/",
+      "source_type": "independent",
+      "retrieved": "2026-08-05",
+      "supports": [
+        "Forbes America's Best Brands for Value ranking",
+        "HundredX survey of more than 160,000 US consumers"
+      ]
+    },
+    {
+      "source_id": "time-best-private-companies",
+      "title": "How TIME and Statista Determined America's Best Private Companies of 2026",
+      "owner": "TIME",
+      "url": "https://time.com/article/2026/07/08/americas-best-private-companies-2026-methodology/",
+      "source_type": "independent",
+      "retrieved": "2026-08-05",
+      "supports": [
+        "TIME America's Best Private Companies 2026",
+        "Statista employee survey methodology"
+      ]
+    },
+    {
+      "source_id": "plant-a-best-stores",
+      "title": "America's Best Stores 2026 methodology",
+      "owner": "Plant-A Insights Group",
+      "url": "https://plant-a.com/projects/americas-best-stores-2026/",
+      "source_type": "independent",
+      "retrieved": "2026-08-05",
+      "supports": [
+        "USA Today America's Best Stores",
+        "customer survey methodology"
+      ]
+    },
+    {
+      "source_id": "usnews-best-companies-methodology",
+      "title": "How We Determined the U.S. News Best Companies to Work For",
+      "owner": "U.S. News & World Report",
+      "url": "https://careers.usnews.com/companies/methodology",
+      "source_type": "independent",
+      "retrieved": "2026-08-05",
+      "supports": [
+        "U.S. News Best Companies to Work For",
+        "employee survey methodology"
+      ]
+    },
+    {
+      "source_id": "melaleuca-awards",
+      "title": "Melaleuca, The Wellness Company awards and recognition",
+      "owner": "Melaleuca, Inc.",
+      "url": "https://melaleucaawards.com/awards/",
+      "source_type": "primary",
+      "retrieved": "2026-08-05",
+      "supports": [
+        "company-collected list of recognitions",
+        "brand name Melaleuca The Wellness Company"
       ]
     }
   ]

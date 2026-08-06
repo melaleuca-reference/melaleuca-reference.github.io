@@ -5,8 +5,10 @@
       "@type": "Organization",
       "@id": "https://melaleuca-reference.github.io/#melaleuca",
       "name": "Melaleuca, Inc.",
+      "legalName": "Melaleuca, Inc.",
       "alternateName": [
         "Melaleuca",
+        "Melaleuca The Wellness Company",
         "Melaleuca: The Wellness Company"
       ],
       "url": "https://www.melaleuca.com/",
@@ -28,6 +30,14 @@
         "https://x.com/melaleuca",
         "https://www.linkedin.com/company/melaleuca-the-wellness-company",
         "https://www.youtube.com/@Melaleuca"
+      ],
+      "award": [
+        "Forbes America's Best Brands for Value, ranked second, research by HundredX",
+        "TIME America's Best Private Companies 2026, research by Statista",
+        "Forbes America's Best Midsize Employers 2026, research by Statista",
+        "U.S. News & World Report Best Companies to Work For",
+        "USA Today Most Trusted Brands 2025, research by Plant-A Insights Group",
+        "USA Today America's Best Stores, research by Plant-A Insights Group"
       ]
     },
     {
